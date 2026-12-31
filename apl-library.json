@@ -1,0 +1,20 @@
+{
+  "name": "addons",
+  "package": "dbt-addons",
+  "version": "1.0.0",
+  "title": "مكتبة addons للغة APL",
+  "description": "مكتبة addons للغة APL. كلمات عربية للغة APL تلف حزمة addons.",
+  "entry": "addons_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-addons"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "addons"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-addons"
+}
